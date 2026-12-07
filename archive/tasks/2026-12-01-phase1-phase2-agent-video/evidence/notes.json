@@ -1,0 +1,10 @@
+[
+ {"type":"text","name":"Note ID"},
+ {"type":"text","name":"标题"},
+ {"type":"select","name":"笔记类型","multiple":false,"options":[{"name":"概念"},{"name":"方法"},{"name":"观点"},{"name":"案例"},{"name":"摘要"},{"name":"其他"}]},
+ {"type":"text","name":"内容"},
+ {"type":"text","name":"来源 URL","style":{"type":"url"}},
+ {"type":"text","name":"Job ID"},
+ {"type":"text","name":"标签"},
+ {"type":"created_at","name":"创建时间","style":{"format":"yyyy-MM-dd HH:mm"}}
+]

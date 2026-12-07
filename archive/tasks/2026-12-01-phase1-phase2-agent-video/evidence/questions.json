@@ -1,0 +1,10 @@
+[
+ {"type":"text","name":"Question ID"},
+ {"type":"text","name":"问题"},
+ {"type":"text","name":"原因"},
+ {"type":"select","name":"优先级","multiple":false,"options":[{"name":"P0"},{"name":"P1"},{"name":"P2"},{"name":"P3"}]},
+ {"type":"select","name":"状态","multiple":false,"options":[{"name":"待研究"},{"name":"研究中"},{"name":"已解决"},{"name":"已归档"}]},
+ {"type":"text","name":"来源 URL","style":{"type":"url"}},
+ {"type":"text","name":"Job ID"},
+ {"type":"created_at","name":"创建时间","style":{"format":"yyyy-MM-dd HH:mm"}}
+]

@@ -1,0 +1,51 @@
+{
+  "client_token": "phase0-20261130-ai-http-v1",
+  "title": "Phase0 AI与HTTP步骤验证",
+  "steps": [
+    {
+      "id": "trigger_1",
+      "type": "AddRecordTrigger",
+      "title": "新增记录触发",
+      "next": "ai_1",
+      "data": {
+        "table_name": "AI字段验证",
+        "watched_field_name": "输入文本",
+        "condition_list": null
+      }
+    },
+    {
+      "id": "ai_1",
+      "type": "GenerateAiTextAction",
+      "title": "原生AI总结",
+      "next": "http_1",
+      "data": {
+        "prompt": [
+          { "value_type": "text", "value": "请总结以下内容：" },
+          { "value_type": "ref", "value": "$.trigger_1.fldIHOYymd" }
+        ]
+      }
+    },
+    {
+      "id": "http_1",
+      "type": "HTTPClientAction",
+      "title": "调用外部OpenAI兼容接口",
+      "next": null,
+      "data": {
+        "method": "POST",
+        "url": [
+          { "value_type": "text", "value": "https://httpbin.org/post" }
+        ],
+        "headers": [
+          { "key": "Content-Type", "value": [{ "value_type": "text", "value": "application/json" }] },
+          { "key": "Authorization", "value": [{ "value_type": "text", "value": "Bearer ${OPENCODE_GO_API_KEY}" }] }
+        ],
+        "body_type": "raw",
+        "raw_body": [
+          { "value_type": "text", "value": "{\"model\":\"deepseek-v4.1-flash\",\"input\":\"test\"}" }
+        ],
+        "response_type": "json",
+        "response_value": "{\"json\":{}}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-06",
+  "task": "source-actions-type-labels",
+  "backend": {
+    "pytest": "69 passed",
+    "discard_endpoint": "POST /api/sources/{id}/discard",
+    "idempotent": true
+  },
+  "frontend": {
+    "build": "passed",
+    "viewport_checks": "7/7 passed",
+    "horizontal_overflow": false,
+    "console_errors": [],
+    "failed_responses": []
+  },
+  "browser_checks": {
+    "idea_label": "个人随想",
+    "idea_evidence_label": "随想原文",
+    "article_evidence_label": "文章原文",
+    "video_evidence_label": "字幕原文",
+    "upload_time_visible": true,
+    "discard_button_left_of_open": true
+  },
+  "data_change": {
+    "soft_discarded_source": "src_df08c660e5d648fda4c2",
+    "reason": "BV1demo is historical demo data with no real media",
+    "preserved_real_source": "src_40648f649a3c44c59217",
+    "real_source_transcript_chars": 3546,
+    "raw_messages_deleted": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-06",
+  "task": "feedback-driven-analysis",
+  "migration": "b7f1c9d2a4e6",
+  "database_backup": "data/backups/personal_ai_os_before_feedback_20261206-162906.db",
+  "tests": {
+    "pytest": "73 passed",
+    "frontend_build": "passed"
+  },
+  "browser": {
+    "viewport_checks": "7/7 passed",
+    "horizontal_overflow": false,
+    "console_errors": [],
+    "failed_responses": [],
+    "full_content_visible": true,
+    "webkit_line_clamp": "none",
+    "reject_reason_panel_visible": true
+  },
+  "regeneration": {
+    "source_id": "src_5184f99ea557406e979d",
+    "before_notes": 13,
+    "after_total_notes": 8,
+    "conclusions": 4,
+    "questions": 4,
+    "commercial_meta_notes": 0,
+    "transcript_chars": 3143,
+    "deleted_pending_notes": 13,
+    "accepted_and_rejected_preserved": true
+  },
+  "data_counts": {
+    "ai_notes_total": 149,
+    "pending": 142,
+    "accepted": 6,
+    "rejected": 1,
+    "jobs": 13
+  }
+}

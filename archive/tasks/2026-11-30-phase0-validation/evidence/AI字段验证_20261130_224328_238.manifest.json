@@ -1,0 +1,60 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "PLw6bVKjmaG4nxsYjqzcdQ61nHd",
+  "table_id": "AI字段验证",
+  "rev": 2,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "record_scope": "selected_record_ids",
+    "requested_record_count": 1
+  },
+  "records_count": 1,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "D:\\personal-workspace\\AI字段验证_20261130_224328_238.ndjson",
+  "record_file_size_bytes": 138,
+  "manifest_file": "D:\\personal-workspace\\AI字段验证_20261130_224328_238.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28fvTUqHQ85"
+    },
+    "状态": {
+      "field_id": "fld6HUdjlJ",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "待处理"
+      ]
+    },
+    "输入文本": {
+      "field_id": "fldIHOYymd",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 15
+      },
+      "example": "Phase0 HTTP运行验证"
+    },
+    "输出文本": {
+      "field_id": "fld00jnOZj",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 23
+      },
+      "example": "https://httpbin.org/get"
+    }
+  }
+}

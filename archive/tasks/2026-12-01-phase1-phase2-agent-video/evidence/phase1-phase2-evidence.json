@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-01",
+  "phase1": {
+    "simulation_job": {
+      "job_id": "sim-phase1-001",
+      "record_id": "reczz28fxgptGmp5",
+      "status": "completed",
+      "completed_stages": [
+        "probe",
+        "transcribe",
+        "summarize"
+      ]
+    },
+    "cross_device_job": {
+      "job_id": "sim-phase1-two-device-001",
+      "record_id": "reczz28fxlaaMwxP",
+      "old_device": "home-pc",
+      "new_device": "office-pc",
+      "new_device_id": "11d40f85-0b5e-489b-8370-7c8d7ab58d70",
+      "claim_count": 2,
+      "status": "completed",
+      "completed_stages": [
+        "probe",
+        "transcribe",
+        "summarize"
+      ],
+      "old_writer_blocked": true
+    },
+    "devices": [
+      {
+        "name": "home-pc",
+        "device_id": "61457ec8-1f8a-4830-9fea-3ee1b99b275e"
+      },
+      {
+        "name": "office-pc",
+        "device_id": "11d40f85-0b5e-489b-8370-7c8d7ab58d70"
+      }
+    ]
+  },
+  "phase2": {
+    "youtube_subtitle": {
+      "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "title": "Me at the zoo",
+      "segments": 6,
+      "source": "youtube_subtitle"
+    },
+    "bilibili_subtitle": {
+      "url": "https://www.bilibili.com/video/BV1Ci1Az5EsP",
+      "segments": 613,
+      "source": "bilibili_subtitle"
+    },
+    "audio_extraction": {
+      "url": "https://www.bilibili.com/video/BV1av411i7Vp",
+      "duration_seconds": 72.677,
+      "audio_bytes": 1746228,
+      "format": "mp3"
+    },
+    "no_subtitle_pipeline": {
+      "job_id": "video-phase2-asr-001",
+      "record_id": "reczz28fxtKlkdx4",
+      "asr_provider": "mock",
+      "status": "completed",
+      "audio_file_present": true,
+      "transcript_source": "mock_asr",
+      "analysis_document": "https://my.feishu.cn/docx/MXtSd7qmTou709xOwzbcBvoln3e"
+    },
+    "youtube_pipeline": {
+      "job_id": "video-phase2-001",
+      "record_id": "reczz28fxq7zE4Yv",
+      "source_id": "youtube-jNQXAC9IVRw",
+      "transcript_document": "https://my.feishu.cn/docx/G3SqdTJIFoshA9xyt5AcRYUHnBd",
+      "analysis_document": "https://my.feishu.cn/docx/Fqu8dLFXIoxj8NxV6uIcgJRynhb",
+      "notes_created": 2,
+      "questions_created": 2,
+      "status": "completed"
+    },
+    "checkpoint_document_job": {
+      "job_id": "video-phase2-checkpoint-doc-001",
+      "record_id": "reczz28fy7CNbO2l",
+      "status": "completed",
+      "transcript_document": "https://my.feishu.cn/docx/K7BidG8VdogLv3xZ0jNc0AfBnWU",
+      "analysis_document": "https://my.feishu.cn/docx/CvEudCZPyoTgQzxlkrscSNwrnwe"
+    }
+  },
+  "feishu_tables": {
+    "sources": "tblayRqE5cplezx9",
+    "notes": "tblXIfL9rAc3KGFo",
+    "questions": "tbltkpVzRTvEfccx"
+  },
+  "automated_tests": {
+    "count": 22,
+    "status": "passed"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "PLw6bVKjmaG4nxsYjqzcdQ61nHd",
+  "table_id": "AI字段验证",
+  "rev": 4,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "record_scope": "selected_record_ids",
+    "requested_record_count": 1
+  },
+  "records_count": 1,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "D:\\personal-workspace\\AI字段验证_20261130_224459_174.ndjson",
+  "record_file_size_bytes": 317,
+  "manifest_file": "D:\\personal-workspace\\AI字段验证_20261130_224459_174.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28fvV1uHvij"
+    },
+    "状态": {
+      "field_id": "fld6HUdjlJ",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "待处理"
+      ]
+    },
+    "输入文本": {
+      "field_id": "fldIHOYymd",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 39
+      },
+      "example": "飞书原生 AI 运行验证：今天项目进展顺利，主要风险是模型调用额度和权限配置。"
+    },
+    "输出文本": {
+      "field_id": "fld00jnOZj",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 40
+      },
+      "example": "飞书原生AI运行验证项目当日进展顺利，当前主要风险为模型调用额度及权限配置问题。"
+    }
+  }
+}

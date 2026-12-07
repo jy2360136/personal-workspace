@@ -1,0 +1,100 @@
+{
+  "apply": true,
+  "backup": "D:\\personal-workspace\\test-results\\2026-12-04-pre-reset-backup\\base-schema.json",
+  "cleared_tables": [
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "Thoughts"
+    },
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "Sources"
+    },
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "Notes"
+    },
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "Questions"
+    },
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "Topics"
+    },
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "Evidence"
+    },
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "Drafts"
+    },
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "Reviews"
+    },
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "Knowledge Links"
+    },
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "收集箱"
+    },
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "关键词词云"
+    },
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "主题工作台"
+    },
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "主题深入"
+    },
+    {
+      "before": 0,
+      "deleted": 0,
+      "table": "创作发布"
+    }
+  ],
+  "executed_at": "2026-12-04T09:27:43.102504+08:00",
+  "inbox_scrub": {
+    "records_scrubbed": 11,
+    "table": "Inbox"
+  },
+  "moved_tables": [
+    {
+      "moved": false,
+      "reason": "already_in_system",
+      "table": "收集箱"
+    },
+    {
+      "moved": false,
+      "reason": "already_in_system",
+      "table": "关键词词云"
+    }
+  ],
+  "ok": true,
+  "preserved_tables": [
+    "Inbox",
+    "Agent Jobs",
+    "Agent Devices",
+    "知识卡片"
+  ]
+}

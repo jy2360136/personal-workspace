@@ -1,0 +1,49 @@
+{
+  "client_token": "phase0-20261130-http-runtime-v1",
+  "title": "Phase0 HTTP运行验证",
+  "steps": [
+    {
+      "id": "trigger_1",
+      "type": "AddRecordTrigger",
+      "title": "新增记录触发",
+      "next": "http_1",
+      "data": {
+        "table_name": "AI字段验证",
+        "watched_field_name": "输入文本",
+        "condition_list": null
+      }
+    },
+    {
+      "id": "http_1",
+      "type": "HTTPClientAction",
+      "title": "请求外部 HTTP 服务",
+      "next": "write_1",
+      "data": {
+        "method": "GET",
+        "url": [
+          { "value_type": "text", "value": "https://httpbin.org/get" }
+        ],
+        "response_type": "json",
+        "response_value": "{\"url\":\"https://httpbin.org/get\"}"
+      }
+    },
+    {
+      "id": "write_1",
+      "type": "SetRecordAction",
+      "title": "回写 HTTP 响应",
+      "next": null,
+      "data": {
+        "table_name": "AI字段验证",
+        "ref_info": { "step_id": "trigger_1" },
+        "field_values": [
+          {
+            "field_name": "输出文本",
+            "value": [
+              { "value_type": "ref", "value": "$.http_1.body.url" }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-06",
+  "task": "note-card-compact",
+  "frontend": {
+    "build": "passed",
+    "viewport_checks": "7/7 passed",
+    "horizontal_overflow": false,
+    "console_errors": [],
+    "failed_responses": []
+  },
+  "browser_checks": {
+    "status_badge_removed_from_cards": true,
+    "type_badge_inline_with_title": true,
+    "source_location_hidden": true,
+    "deep_question_label_absent": true
+  }
+}

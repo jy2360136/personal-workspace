@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-07",
+  "task": "source-chapter-anchors",
+  "migration": "c91d4a7e2b10",
+  "tests": {
+    "pytest": "75 passed",
+    "frontend_build": "passed",
+    "alembic_check": "no pending operations"
+  },
+  "sections": [
+    {
+      "source": "最被低估的4种补剂",
+      "type": "video",
+      "sections": 5,
+      "notes": 7,
+      "anchored": 7
+    },
+    {
+      "source": "女儿上小学了，AI时代，下一代学什么？",
+      "type": "video",
+      "sections": 3,
+      "notes": 4,
+      "anchored": 4
+    },
+    {
+      "source": "Prompt和Skill之后，我们可能都得学一点AI管理学",
+      "type": "article",
+      "sections": 6,
+      "notes": 11,
+      "anchored": 11
+    }
+  ],
+  "ui": {
+    "desktop_viewport": "1176x966",
+    "viewport_checks": "7/7 passed",
+    "horizontal_overflow": false,
+    "video_highlights": 7,
+    "article_highlights": 11,
+    "highlight_to_note": "passed",
+    "note_to_origin": "passed",
+    "return_button": "passed",
+    "note_scroll_restored": true,
+    "idea_anchors": 0,
+    "post_login_unexpected_console_errors": 0
+  },
+  "reliability": {
+    "opencode_empty_responses_handled": true,
+    "failed_job_rewrote_data": false,
+    "deterministic_section_fallback": true
+  },
+  "data_counts": {
+    "ai_notes_total": 129,
+    "pending": 122,
+    "accepted": 6,
+    "rejected": 1,
+    "jobs": 24
+  }
+}

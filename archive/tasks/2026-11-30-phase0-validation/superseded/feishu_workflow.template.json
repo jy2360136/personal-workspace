@@ -1,0 +1,74 @@
+{
+  "client_token": "{{CLIENT_TOKEN}}",
+  "title": "{{WORKFLOW_TITLE}}",
+  "steps": [
+    {
+      "id": "trigger_1",
+      "type": "AddRecordTrigger",
+      "title": "新增记录触发",
+      "next": "http_1",
+      "data": {
+        "table_name": "{{TABLE_NAME}}",
+        "watched_field_name": "{{INPUT_FIELD}}",
+        "condition_list": null
+      }
+    },
+    {
+      "id": "http_1",
+      "type": "HTTPClientAction",
+      "title": "调用 Local Agent",
+      "next": "write_1",
+      "data": {
+        "method": "POST",
+        "url": [
+          { "value_type": "text", "value": "{{BRIDGE_URL}}" }
+        ],
+        "headers": [
+          { "key": "Content-Type", "value": [{ "value_type": "text", "value": "application/x-www-form-urlencoded" }] },
+          { "key": "Authorization", "value": [{ "value_type": "text", "value": "Bearer {{BRIDGE_TOKEN}}" }] }
+        ],
+        "body_type": "form-urlencoded",
+        "form_body": [
+          {
+            "key": "text",
+            "value": [
+              { "value_type": "ref", "value": "$.trigger_1.{{INPUT_FIELD_ID}}" }
+            ]
+          },
+          {
+            "key": "instructions",
+            "value": [
+              { "value_type": "text", "value": "请用简体中文总结，保留关键事实和结论。" }
+            ]
+          },
+          {
+            "key": "max_output_tokens",
+            "value": [
+              { "value_type": "text", "value": "512" }
+            ]
+          }
+        ],
+        "response_type": "json",
+        "response_value": "{\"ok\":true,\"text\":\"summary\",\"model\":\"deepseek-v4.1-flash\",\"response_id\":\"resp_xxx\",\"usage\":{}}"
+      }
+    },
+    {
+      "id": "write_1",
+      "type": "SetRecordAction",
+      "title": "回写 AI 结果",
+      "next": null,
+      "data": {
+        "table_name": "{{TABLE_NAME}}",
+        "ref_info": { "step_id": "trigger_1" },
+        "field_values": [
+          {
+            "field_name": "{{OUTPUT_FIELD}}",
+            "value": [
+              { "value_type": "ref", "value": "$.http_1.text" }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

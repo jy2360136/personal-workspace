@@ -1,0 +1,204 @@
+{
+  "prototype": [
+    {
+      "record_id": "reczz28fw12HBR0G",
+      "标题": "视频线索：神经网络直觉",
+      "内容": "刷到一个讲神经网络直觉的公开视频，想提炼它的核心讲解路径，并整理成以后复习用的笔记。",
+      "链接": "[https://www.youtube.com/watch?v=aircAruvnKk](https://www.youtube.com/watch?v=aircAruvnKk)",
+      "处理状态": [
+        "已处理"
+      ],
+      "整理结果": "## 一句话摘要\n看到一条讲解“神经网络直觉”的公开视频，准备提炼它的讲解路径，并整理成复习笔记，但目前只有标题和链接，没有正文内容。\n\n## 核心要点\n- 线索来源：公开视频，主题为“神经网络直觉”。\n- 原始意图：理解视频的讲解脉络，而不是只收藏链接。\n- 最终用途：形成可反复复习的结构化笔记。\n- 当前状态：仅记录标题与链接，尚未观看或整理内容。\n- 限制说明：未获取到链接正文或字幕，无法确认视频的具体章节、论据和结论。\n\n## 可执行下一步\n1. 打开链接观看视频，确认视频主题与标题是否一致。\n2. 按“引入问题 → 核心概念 → 直观类比 → 关键结论”的顺序记录讲解路径。\n3. 每看完一个章节，记录 1–3 条要点及仍不清楚的问题。\n4. 如果视频有字幕，导出或摘录关键段落，再补充论据与结论。\n5. 观看后回到本笔记，把“核心要点”替换为实际提炼内容，并附上时间戳。\n6. 补充 2–3 个自测问题，便于以后复习。\n\n## 建议标签\n#神经网络 #机器学习 #视频笔记 #待整理 #学习路径\n\n## 处理说明\n本次整理仅基于标题“视频线索：神经网络直觉”和用户备注，未获取到链接正文或字幕，因此没有提炼视频的具体讲解内容、论据或结论，也没有补充任何外部链接信息。后续获取字幕或观看记录后，可在此基础上继续完善。",
+      "错误信息": null,
+      "处理时间": "2026-11-30T23:40:34.000+08:00"
+    },
+    {
+      "record_id": "reczz28fw12HC2KF",
+      "标题": "零散灵感：个人知识工作流",
+      "内容": "我希望平时在手机飞书里随手记灵感，回家后让电脑上的 Agent 自动整理成摘要、标签和行动项，再写回飞书，不需要飞书主动连我的电脑。",
+      "链接": null,
+      "处理状态": [
+        "已处理"
+      ],
+      "整理结果": "## 一句话摘要\n希望用手机飞书随手记录灵感，回家后由电脑上的 Agent 自动整理为摘要、标签和行动项，并写回飞书，同时避免飞书主动连接自己的电脑。\n\n## 核心要点\n- 记录入口：平时在手机飞书里随手记灵感。\n- 整理时机：回家后由电脑上的 Agent 自动处理。\n- 整理内容：生成摘要、标签和行动项。\n- 结果去向：整理结果写回飞书。\n- 架构约束：不需要飞书主动连接自己的电脑，应由电脑端主动处理或触发。\n- 当前仅为零散灵感，未提供链接正文或具体实现方案。\n\n## 可执行下一步\n- 明确“回家后自动整理”的触发方式：电脑开机、定时任务、手动一键触发或检测到新记录后处理。\n- 确认飞书端记录载体：使用哪个文档、表格、多维表格或消息入口，并定义统一记录格式。\n- 设计电脑端 Agent 的工作流：读取新记录 → 去重合并 → 生成摘要/标签/行动项 → 写回飞书。\n- 确定“电脑主动拉取/处理”的机制，避免飞书反向连接电脑。\n- 先做一个最小可行流程，用少量测试记录验证读写闭环。\n- 补充数据范围、权限最小化、备份与误写回滚规则。\n\n## 建议标签\n#个人知识管理 #灵感收集 #飞书 #Agent #自动化工作流 #行动项 #知识整理\n\n## 处理说明\n原始记录仅包含标题和用户备注，链接为空，未获取到链接正文或字幕；以上整理完全基于用户原意，未补充具体工具、接口或视频情节。零散灵感已合并为一条可长期保存的工作流设想。",
+      "错误信息": null,
+      "处理时间": "2026-11-30T23:40:50.000+08:00"
+    },
+    {
+      "record_id": "reczz28fw12HDrJq",
+      "标题": "已完成示例",
+      "内容": "这条记录用于验证 Agent 只处理待处理项。",
+      "链接": null,
+      "处理状态": [
+        "已处理"
+      ],
+      "整理结果": null,
+      "错误信息": null,
+      "处理时间": null
+    }
+  ],
+  "sources": [
+    {
+      "record_id": "reczz28fxrr1VPb0",
+      "Source ID": "youtube-jNQXAC9IVRw",
+      "标题": "Me at the zoo",
+      "原始链接": "[https://www.youtube.com/watch?v=jNQXAC9IVRw](https://www.youtube.com/watch?v=jNQXAC9IVRw)",
+      "平台": "youtube",
+      "Job ID": "video-phase2-001"
+    },
+    {
+      "record_id": "reczz28fxuYvdZOo",
+      "Source ID": "bilibili-BV1av411i7Vp",
+      "标题": "这是一群鱼呀—小饿鱼，鱼食来了",
+      "原始链接": "[https://www.bilibili.com/video/BV1av411i7Vp](https://www.bilibili.com/video/BV1av411i7Vp)",
+      "平台": "bilibili",
+      "Job ID": "video-phase2-asr-001"
+    },
+    {
+      "record_id": "reczz28fy8sktJN6",
+      "Source ID": "youtube-jNQXAC9IVRw",
+      "标题": "Me at the zoo",
+      "原始链接": "[https://www.youtube.com/watch?v=jNQXAC9IVRw](https://www.youtube.com/watch?v=jNQXAC9IVRw)",
+      "平台": "youtube",
+      "Job ID": "video-phase2-checkpoint-doc-001"
+    },
+    {
+      "record_id": "reczz28gDFZiWKgO",
+      "Source ID": "bilibili-BV14teJ6sEzR_p1",
+      "标题": "OAuth 2.0 不是认证协议：真正回答「你是谁」的是 OIDC",
+      "原始链接": "[https://b23.tv/TFIH5p1](https://b23.tv/TFIH5p1)",
+      "平台": "bilibili",
+      "Job ID": "bot-3a94b6c92ea4"
+    }
+  ],
+  "notes": [
+    {
+      "record_id": "reczz28fxru89p47",
+      "Note ID": "youtube-jNQXAC9IVRw-N1",
+      "标题": "长鼻（trunk）",
+      "Job ID": "video-phase2-001"
+    },
+    {
+      "record_id": "reczz28fxru8DNpQ",
+      "Note ID": "youtube-jNQXAC9IVRw-N2",
+      "标题": "拟声词字幕",
+      "Job ID": "video-phase2-001"
+    },
+    {
+      "record_id": "reczz28fy8vsmzVI",
+      "Note ID": "youtube-jNQXAC9IVRw-N1",
+      "标题": "大象的象鼻（trunk）",
+      "Job ID": "video-phase2-checkpoint-doc-001"
+    },
+    {
+      "record_id": "reczz28fy8vsp39f",
+      "Note ID": "youtube-jNQXAC9IVRw-N2",
+      "标题": "口语指称（these guys）",
+      "Job ID": "video-phase2-checkpoint-doc-001"
+    },
+    {
+      "record_id": "reczz28fy8vsmdUx",
+      "Note ID": "youtube-jNQXAC9IVRw-N3",
+      "标题": "音效转写标记",
+      "Job ID": "video-phase2-checkpoint-doc-001"
+    }
+  ],
+  "questions": [
+    {
+      "record_id": "reczz28fxrxJugMJ",
+      "Question ID": "youtube-jNQXAC9IVRw-Q1",
+      "问题": "在仅约十几秒的短视频中，哪些语言和非语言元素承担主要信息传递功能？",
+      "Job ID": "video-phase2-001"
+    },
+    {
+      "record_id": "reczz28fxrxJuCEG",
+      "Question ID": "youtube-jNQXAC9IVRw-Q2",
+      "问题": "转写中的拟声词“baaaaaaaaaaahhh!!”对观众理解是必要信息还是氛围补充？",
+      "Job ID": "video-phase2-001"
+    },
+    {
+      "record_id": "reczz28fxud6V8YM",
+      "Question ID": "bilibili-BV1av411i7Vp-Q1",
+      "问题": "为什么 mock_asr 转写只返回“这是模拟转写文本。”而没有任何实际语音内容或时间戳？",
+      "Job ID": "video-phase2-asr-001"
+    },
+    {
+      "record_id": "reczz28fxud6TXl4",
+      "Question ID": "bilibili-BV1av411i7Vp-Q2",
+      "问题": "在只有占位转写的条件下，能否通过重新运行 ASR 或获取原始音频来补全带时间戳的转写？",
+      "Job ID": "video-phase2-asr-001"
+    },
+    {
+      "record_id": "reczz28fxud6SNDG",
+      "Question ID": "bilibili-BV1av411i7Vp-Q3",
+      "问题": "该视频的标题信息“这是一群鱼呀—小饿鱼，鱼食来了”是否来自视频元数据而非转写内容？",
+      "Job ID": "video-phase2-asr-001"
+    },
+    {
+      "record_id": "reczz28fy8yqslKy",
+      "Question ID": "youtube-jNQXAC9IVRw-Q1",
+      "问题": "在只有文本转写且无逐句时间戳的情况下，如何为《Me at the zoo》这类短视频确定可靠章节边界？",
+      "Job ID": "video-phase2-checkpoint-doc-001"
+    },
+    {
+      "record_id": "reczz28fy8yqskYa",
+      "Question ID": "youtube-jNQXAC9IVRw-Q2",
+      "问题": "转写中的‘these guys’是否只能指大象？",
+      "Job ID": "video-phase2-checkpoint-doc-001"
+    },
+    {
+      "record_id": "reczz28fy8yqtrGy",
+      "Question ID": "youtube-jNQXAC9IVRw-Q3",
+      "问题": "‘really really long trunks’应被视为事实描述还是主观强调？",
+      "Job ID": "video-phase2-checkpoint-doc-001"
+    },
+    {
+      "record_id": "reczz28fy8yqsqgI",
+      "Question ID": "youtube-jNQXAC9IVRw-Q4",
+      "问题": "括号音效‘(baaaaaaaaaaahhh!!)’应由谁或什么发出？",
+      "Job ID": "video-phase2-checkpoint-doc-001"
+    }
+  ],
+  "devices": [
+    {
+      "record_id": "reczz28fwQCTNOST",
+      "Device ID": "c92bd24d-fe1d-4c59-8125-01781926f7c2",
+      "Device Name": "phase0-verification",
+      "Hostname": "WIN-VQUJK7HPGTG",
+      "Status": [
+        "online"
+      ],
+      "Current Job ID": null
+    },
+    {
+      "record_id": "reczz28fxgSsA6un",
+      "Device ID": "fa339c81-bd8a-4860-a90d-9672b003105d",
+      "Device Name": "office-pc",
+      "Hostname": "WIN-VQUJK7HPGTG",
+      "Status": [
+        "idle"
+      ],
+      "Current Job ID": null
+    },
+    {
+      "record_id": "reczz28fxlD16KHm",
+      "Device ID": "61457ec8-1f8a-4830-9fea-3ee1b99b275e",
+      "Device Name": "home-pc",
+      "Hostname": "WIN-VQUJK7HPGTG",
+      "Status": [
+        "idle"
+      ],
+      "Current Job ID": null
+    },
+    {
+      "record_id": "reczz28fxlDCQC9I",
+      "Device ID": "11d40f85-0b5e-489b-8370-7c8d7ab58d70",
+      "Device Name": "office-pc",
+      "Hostname": "WIN-VQUJK7HPGTG",
+      "Status": [
+        "idle"
+      ],
+      "Current Job ID": null
+    }
+  ]
+}

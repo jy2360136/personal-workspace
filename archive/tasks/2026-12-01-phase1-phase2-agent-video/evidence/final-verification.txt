@@ -1,0 +1,94 @@
+Personal AI OS Phase 1+2 verification
+Timestamp: 2026-12-01T01:24:56.0005463+08:00
+
+[unittest]
+test_http_error_is_sanitized_and_exposed (test_adapter.OpenCodeGoAdapterTests.test_http_error_is_sanitized_and_exposed) ... ok
+test_request_shape_and_text_extraction (test_adapter.OpenCodeGoAdapterTests.test_request_shape_and_text_extraction) ... ok
+test_static_adapter_contract (test_adapter.OpenCodeGoAdapterTests.test_static_adapter_contract) ... ok
+test_structured_analysis_and_markdown (test_analysis.AnalysisTests.test_structured_analysis_and_markdown) ... ok
+test_auth_error_is_non_retryable (test_asr.ASRTests.test_auth_error_is_non_retryable) ... ok
+test_long_audio_is_split_and_timestamps_are_merged (test_asr.ASRTests.test_long_audio_is_split_and_timestamps_are_merged) ... ok
+test_openai_compatible_transcription (test_asr.ASRTests.test_openai_compatible_transcription) ... ok
+test_expired_job_resumes_existing_checkpoint (test_scheduler.AgentRunnerTests.test_expired_job_resumes_existing_checkpoint) ... ok
+test_old_device_cannot_write_after_new_claim (test_scheduler.AgentRunnerTests.test_old_device_cannot_write_after_new_claim) ... ok
+test_retryable_failure_moves_to_retry_pending (test_scheduler.AgentRunnerTests.test_retryable_failure_moves_to_retry_pending) ... ok
+test_simulation_job_completes (test_scheduler.AgentRunnerTests.test_simulation_job_completes) ... ok
+test_cancellation_does_not_mark_job_failed (test_scheduler.CancellationTests.test_cancellation_does_not_mark_job_failed) ... ok
+test_bilibili_prefers_manual_chinese (test_subtitles.SubtitleTests.test_bilibili_prefers_manual_chinese) ... ok
+test_bilibili_subtitle_payload (test_subtitles.SubtitleTests.test_bilibili_subtitle_payload) ... ok
+test_youtube_json3_parser (test_subtitles.SubtitleTests.test_youtube_json3_parser) ... ok
+test_youtube_language_priority (test_subtitles.SubtitleTests.test_youtube_language_priority) ... ok
+test_youtube_vtt_parser (test_subtitles.SubtitleTests.test_youtube_vtt_parser) ... ok
+test_dry_run_does_not_write (test_sync.SyncRunnerTests.test_dry_run_does_not_write) ... ok
+test_model_failure_marks_record_failed (test_sync.SyncRunnerTests.test_model_failure_marks_record_failed) ... ok
+test_non_pending_record_is_skipped (test_sync.SyncRunnerTests.test_non_pending_record_is_skipped) ... ok
+test_pending_record_is_processed_and_written_back (test_sync.SyncRunnerTests.test_pending_record_is_processed_and_written_back) ... ok
+test_pipeline_uses_platform_subtitle_and_writes_documents (test_video_pipeline.VideoPipelineTests.test_pipeline_uses_platform_subtitle_and_writes_documents) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 4.969s
+
+OK
+unittest_exit=0
+
+[compileall]
+compile_exit=0
+
+[hygiene]
+Workspace hygiene check passed.
+hygiene_exit=0
+
+[connect]
+{
+  "ok": true,
+  "connected": true,
+  "message": "Feishu user identity is already ready.",
+  "status": {
+    "ok": true,
+    "appId": "cli_ab87348928f89cb1",
+    "brand": "feishu",
+    "identity": "user",
+    "user": {
+      "status": "ready",
+      "tokenStatus": "valid",
+      "expiresAt": "2026-12-01T02:48:19+08:00",
+      "refreshExpiresAt": "2026-12-08T00:48:19+08:00"
+    },
+    "bot": {
+      "status": "ready"
+    }
+  }
+}
+connect_exit=0
+
+[youtube_subtitle]
+{
+  "ok": true,
+  "video_id": "jNQXAC9IVRw",
+  "title": "Me at the zoo",
+  "platform": "youtube",
+  "uploader": "jawed",
+  "duration": 19.0,
+  "subtitle": {
+    "found": true,
+    "source": "youtube_subtitle",
+    "segments": 6
+  }
+}
+youtube_exit=0
+
+[bilibili_subtitle]
+{
+  "ok": true,
+  "video_id": "BV1Ci1Az5EsP",
+  "title": "7������Ƶ��1�ꣿ�հ�������Ļ���ж����ף�",
+  "platform": "bilibili",
+  "uploader": "Ӱ��쫷�",
+  "duration": 1234.474,
+  "subtitle": {
+    "found": true,
+    "source": "bilibili_subtitle",
+    "segments": 613
+  }
+}
+bilibili_exit=0

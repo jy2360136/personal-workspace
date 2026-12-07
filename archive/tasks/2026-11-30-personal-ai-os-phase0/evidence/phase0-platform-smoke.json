@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-30",
+  "base": {
+    "name": "Local Agent 灵感收件箱 - 20261130",
+    "token": "ZyxhbEhssarM15soWPXcUyAFnBh",
+    "url": "https://my.feishu.cn/base/ZyxhbEhssarM15soWPXcUyAFnBh"
+  },
+  "tables": {
+    "inbox": {"id": "tblCZTA3IQOLnwwL", "read_write": true},
+    "agent_jobs": {"id": "tblnjNGLreGKbWTn", "read_write": true},
+    "agent_devices": {"id": "tblwPNh1E4gd3NtI", "read_write": true},
+    "inspiration_video": {"id": "tblnRSPC1j01B7Py", "read_write": true}
+  },
+  "cloud_document": {
+    "id": "B2HNdBOnCon0o1xCY62cJhZUnpf",
+    "url": "https://my.feishu.cn/docx/B2HNdBOnCon0o1xCY62cJhZUnpf",
+    "create": true,
+    "append_update": true,
+    "fetch": true,
+    "revision_id": 4
+  },
+  "local_agent_sync": {
+    "direction": "local-agent-pulls-feishu",
+    "candidates": 2,
+    "processed": 2,
+    "failed": 0,
+    "model": "deepseek-v4.1-flash"
+  }
+}

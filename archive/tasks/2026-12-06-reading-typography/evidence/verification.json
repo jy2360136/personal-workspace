@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-06",
+  "task": "reading-typography",
+  "computed_styles": {
+    "source_summary": {
+      "fontSize": "15px",
+      "lineHeight": "28px"
+    },
+    "transcript": {
+      "fontSize": "14px",
+      "lineHeight": "28px"
+    },
+    "note_title": {
+      "fontSize": "16px",
+      "lineHeight": "28px"
+    },
+    "note_body": {
+      "fontSize": "15px",
+      "lineHeight": "28px"
+    },
+    "original_excerpt": {
+      "fontSize": "14px",
+      "lineHeight": "24px"
+    }
+  },
+  "responsive": {
+    "viewports": "7/7 passed",
+    "horizontal_overflow": false,
+    "console_errors": [],
+    "failed_responses": []
+  },
+  "frontend_build": "passed"
+}

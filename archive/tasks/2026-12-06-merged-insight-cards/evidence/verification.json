@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-06",
+  "task": "merged-insight-cards",
+  "tests": {
+    "pytest": "73 passed",
+    "frontend_build": "passed"
+  },
+  "browser": {
+    "viewport_checks": "7/7 passed",
+    "horizontal_overflow": false,
+    "console_errors": [],
+    "failed_responses": []
+  },
+  "sources": [
+    {
+      "source_id": "src_40648f649a3c44c59217",
+      "title": "女儿上小学了，AI时代，下一代学什么？",
+      "before_notes": 21,
+      "after_notes": 4,
+      "question_cards": 0,
+      "titles": [
+        "AI作为定制家教直接学基础",
+        "coding是当前AI最大杠杆",
+        "AI高手画像与基础原理",
+        "AI杠杆放大效应"
+      ],
+      "every_card_has_follow_up": true
+    },
+    {
+      "source_id": "src_5184f99ea557406e979d",
+      "title": "最被低估的4种补剂，你错过几个",
+      "before_notes": 8,
+      "after_notes": 4,
+      "question_cards": 0,
+      "titles": [
+        "活性维生素B族补充",
+        "高纯度鱼油补充Omega-3",
+        "辅酶Q10与线粒体能量生成",
+        "镁与睡眠、情绪及压力性流失"
+      ],
+      "every_card_has_follow_up": true,
+      "first_attempt": "failed with empty OpenCode response; retry completed successfully without replacing old data"
+    }
+  ],
+  "data_counts": {
+    "ai_notes_total": 128,
+    "pending": 121,
+    "accepted": 6,
+    "rejected": 1,
+    "jobs": 15
+  }
+}

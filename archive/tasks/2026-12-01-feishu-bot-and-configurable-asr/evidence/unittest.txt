@@ -1,0 +1,43 @@
+test_http_error_is_sanitized_and_exposed (test_adapter.OpenCodeGoAdapterTests.test_http_error_is_sanitized_and_exposed) ... ok
+test_request_shape_and_text_extraction (test_adapter.OpenCodeGoAdapterTests.test_request_shape_and_text_extraction) ... ok
+test_static_adapter_contract (test_adapter.OpenCodeGoAdapterTests.test_static_adapter_contract) ... ok
+test_local_qwen_transcript_omits_fake_chapter_timestamps (test_analysis.AnalysisTests.test_local_qwen_transcript_omits_fake_chapter_timestamps) ... ok
+test_structured_analysis_and_markdown (test_analysis.AnalysisTests.test_structured_analysis_and_markdown) ... ok
+test_auth_error_is_non_retryable (test_asr.ASRTests.test_auth_error_is_non_retryable) ... ok
+test_long_audio_is_split_and_timestamps_are_merged (test_asr.ASRTests.test_long_audio_is_split_and_timestamps_are_merged) ... ok
+test_openai_compatible_transcription (test_asr.ASRTests.test_openai_compatible_transcription) ... ok
+test_asr_chunk_settings_are_configurable_from_environment (test_config.ConfigTests.test_asr_chunk_settings_are_configurable_from_environment) ... ok
+test_bot_settings_are_loaded (test_config.ConfigTests.test_bot_settings_are_loaded) ... ok
+test_duplicate_message_is_ignored (test_feishu_bot.FeishuBotTests.test_duplicate_message_is_ignored) ... ok
+test_model_failure_marks_inbox_failed (test_feishu_bot.FeishuBotTests.test_model_failure_marks_inbox_failed) ... ok
+test_text_message_is_stored_and_processed_by_model (test_feishu_bot.FeishuBotTests.test_text_message_is_stored_and_processed_by_model) ... ok
+test_unauthorized_sender_is_ignored (test_feishu_bot.FeishuBotTests.test_unauthorized_sender_is_ignored) ... ignored unauthorized Feishu bot sender ou-other
+ok
+test_video_url_creates_agent_job (test_feishu_bot.FeishuBotTests.test_video_url_creates_agent_job) ... ok
+test_adapter_uses_worker_and_returns_plain_transcript (test_qwen3_local_asr.Qwen3LocalASRTests.test_adapter_uses_worker_and_returns_plain_transcript) ... ok
+test_fuzzy_overlap_deduplication_removes_split_sentence_prefix (test_qwen3_local_asr.Qwen3LocalASRTests.test_fuzzy_overlap_deduplication_removes_split_sentence_prefix) ... ok
+test_local_qwen_markdown_contains_no_timestamps (test_qwen3_local_asr.Qwen3LocalASRTests.test_local_qwen_markdown_contains_no_timestamps) ... ok
+test_low_energy_cut_prefers_silence (test_qwen3_local_asr.Qwen3LocalASRTests.test_low_energy_cut_prefers_silence) ... ok
+test_overlap_deduplication_keeps_unmatched_text (test_qwen3_local_asr.Qwen3LocalASRTests.test_overlap_deduplication_keeps_unmatched_text) ... ok
+test_slice_plan_caps_chunk_length_and_keeps_overlap (test_qwen3_local_asr.Qwen3LocalASRTests.test_slice_plan_caps_chunk_length_and_keeps_overlap) ... ok
+test_expired_job_resumes_existing_checkpoint (test_scheduler.AgentRunnerTests.test_expired_job_resumes_existing_checkpoint) ... ok
+test_old_device_cannot_write_after_new_claim (test_scheduler.AgentRunnerTests.test_old_device_cannot_write_after_new_claim) ... ok
+test_retryable_failure_moves_to_retry_pending (test_scheduler.AgentRunnerTests.test_retryable_failure_moves_to_retry_pending) ... ok
+test_simulation_job_completes (test_scheduler.AgentRunnerTests.test_simulation_job_completes) ... ok
+test_cancellation_does_not_mark_job_failed (test_scheduler.CancellationTests.test_cancellation_does_not_mark_job_failed) ... ok
+test_bilibili_prefers_manual_chinese (test_subtitles.SubtitleTests.test_bilibili_prefers_manual_chinese) ... ok
+test_bilibili_subtitle_payload (test_subtitles.SubtitleTests.test_bilibili_subtitle_payload) ... ok
+test_youtube_json3_parser (test_subtitles.SubtitleTests.test_youtube_json3_parser) ... ok
+test_youtube_language_priority (test_subtitles.SubtitleTests.test_youtube_language_priority) ... ok
+test_youtube_vtt_parser (test_subtitles.SubtitleTests.test_youtube_vtt_parser) ... ok
+test_dry_run_does_not_write (test_sync.SyncRunnerTests.test_dry_run_does_not_write) ... ok
+test_model_failure_marks_record_failed (test_sync.SyncRunnerTests.test_model_failure_marks_record_failed) ... ok
+test_non_pending_record_is_skipped (test_sync.SyncRunnerTests.test_non_pending_record_is_skipped) ... ok
+test_pending_record_is_processed_and_written_back (test_sync.SyncRunnerTests.test_pending_record_is_processed_and_written_back) ... ok
+test_pipeline_reuses_existing_audio_after_interrupted_asr (test_video_pipeline.VideoPipelineTests.test_pipeline_reuses_existing_audio_after_interrupted_asr) ... ok
+test_pipeline_uses_platform_subtitle_and_writes_documents (test_video_pipeline.VideoPipelineTests.test_pipeline_uses_platform_subtitle_and_writes_documents) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 5.095s
+
+OK

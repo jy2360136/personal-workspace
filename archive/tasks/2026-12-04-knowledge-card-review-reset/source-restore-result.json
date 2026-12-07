@@ -1,0 +1,16 @@
+{
+  "apply": true,
+  "inbox_updates": 11,
+  "not_restored": [
+    "Notes",
+    "Questions",
+    "Topics",
+    "Evidence",
+    "Drafts",
+    "Reviews",
+    "Knowledge Links"
+  ],
+  "ok": true,
+  "source_creates": 9,
+  "thought_creates": 2
+}

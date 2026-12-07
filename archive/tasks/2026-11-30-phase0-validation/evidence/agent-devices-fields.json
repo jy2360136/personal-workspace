@@ -1,0 +1,12 @@
+[
+ {"type":"text","name":"Device ID"},
+ {"type":"text","name":"Device Name"},
+ {"type":"text","name":"Hostname"},
+ {"type":"text","name":"Agent Version"},
+ {"type":"text","name":"Capabilities"},
+ {"type":"select","name":"Status","multiple":false,"options":[{"name":"online"},{"name":"offline"},{"name":"idle"},{"name":"busy"}]},
+ {"type":"text","name":"Current Job ID"},
+ {"type":"datetime","name":"Last Heartbeat At","style":{"format":"yyyy-MM-dd HH:mm"}},
+ {"type":"datetime","name":"Registered At","style":{"format":"yyyy-MM-dd HH:mm"}},
+ {"type":"text","name":"Last Error"}
+]

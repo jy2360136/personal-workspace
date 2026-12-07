@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-30",
+  "cli": {
+    "package": "@larksuite/cli",
+    "version": "1.0.100",
+    "doctor_ok": true
+  },
+  "feishu_app": {
+    "app_id": "cli_ab87348928f89cb1",
+    "brand": "feishu",
+    "auth": "personal-account-oauth"
+  },
+  "test_base": {
+    "token": "PLw6bVKjmaG4nxsYjqzcdQ61nHd",
+    "url": "https://my.feishu.cn/base/PLw6bVKjmaG4nxsYjqzcdQ61nHd",
+    "table_id": "tblYZQ01B2AbJ0En",
+    "table_name": "AI字段验证"
+  },
+  "native_ai_field": {
+    "models_observed": [
+      "Auto",
+      "GLM-5.3",
+      "MiniMax-M3",
+      "Doubao-Seed-2.0-Lite"
+    ],
+    "custom_base_url_or_api_key": false,
+    "opencode_go_option": false
+  },
+  "native_ai_workflow": {
+    "workflow_id": "wkfg6UGZXBEJ0ya0",
+    "status": "disabled-after-test",
+    "action_type": "GenerateAiTextAction",
+    "input": "飞书原生 AI 运行验证：今天项目进展顺利，主要风险是模型调用额度和权限配置。",
+    "output": "飞书原生AI运行验证项目当日进展顺利，当前主要风险为模型调用额度及权限配置问题。"
+  },
+  "http_workflow": {
+    "workflow_id": "wkfj07Z4S5Lc58iw",
+    "status": "disabled-after-test",
+    "steps": [
+      "AddRecordTrigger",
+      "HTTPClientAction",
+      "SetRecordAction"
+    ],
+    "target": "https://httpbin.org/get",
+    "record_id": "reczz28fvTUqHQ85",
+    "written_value": "https://httpbin.org/get"
+  },
+  "ai_http_definition_workflow": {
+    "workflow_id": "wkfFxxqIcDuuCLO9",
+    "status": "disabled",
+    "accepted_step_types": [
+      "AddRecordTrigger",
+      "GenerateAiTextAction",
+      "HTTPClientAction"
+    ]
+  },
+  "opencode_go": {
+    "base_url": "https://opencode.ai/zen/go/v1",
+    "model": "deepseek-v4.1-flash",
+    "models_endpoint_ok": true,
+    "responses_endpoint_ok": true,
+    "sample_output": "OK",
+    "required_header": "x-opencode-session",
+    "default_python_user_agent_blocked_by_cloudflare": true,
+    "local_bridge_form_urlencoded_e2e_ok": true
+  }
+}

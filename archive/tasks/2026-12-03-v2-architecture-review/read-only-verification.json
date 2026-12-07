@@ -1,0 +1,92 @@
+{
+  "read_only_verified": true,
+  "table_count_after": 17,
+  "table_count_before": 17,
+  "tables": {
+    "tbl0gWckPJWgJcbr": {
+      "name": "Reviews",
+      "records_count": 7,
+      "rev": 8
+    },
+    "tbl3AXst7eorZUTL": {
+      "name": "Drafts",
+      "records_count": 1,
+      "rev": 7
+    },
+    "tbl9nIChoXHAVZSD": {
+      "name": "Topics",
+      "records_count": 10,
+      "rev": 59
+    },
+    "tblAhrMZrRp59dmg": {
+      "name": "主题工作台",
+      "records_count": 10,
+      "rev": 26
+    },
+    "tblCZTA3IQOLnwwL": {
+      "name": "Inbox",
+      "records_count": 10,
+      "rev": 45
+    },
+    "tblJPdlEGEgdpxPT": {
+      "name": "创作发布",
+      "records_count": 1,
+      "rev": 26
+    },
+    "tblJpYWxwd9RKFwS": {
+      "name": "Knowledge Links",
+      "records_count": 40,
+      "rev": 40
+    },
+    "tblNPWyEuCwrq6dm": {
+      "name": "收集箱",
+      "records_count": 9,
+      "rev": 28
+    },
+    "tblVHuCoe2D0Pdzy": {
+      "name": "Evidence",
+      "records_count": 2,
+      "rev": 6
+    },
+    "tblXIfL9rAc3KGFo": {
+      "name": "Notes",
+      "records_count": 53,
+      "rev": 35
+    },
+    "tblayRqE5cplezx9": {
+      "name": "Sources",
+      "records_count": 8,
+      "rev": 29
+    },
+    "tbljs1k6xzi1c0uS": {
+      "name": "主题深入",
+      "records_count": 32,
+      "rev": 34
+    },
+    "tblnjNGLreGKbWTn": {
+      "name": "Agent Jobs",
+      "records_count": 18,
+      "rev": 390
+    },
+    "tbltPTv0RnEBCJ1G": {
+      "name": "Thoughts",
+      "records_count": 2,
+      "rev": 7
+    },
+    "tbltkpVzRTvEfccx": {
+      "name": "Questions",
+      "records_count": 50,
+      "rev": 60
+    },
+    "tblv0skAflg7Vljp": {
+      "name": "关键词词云",
+      "records_count": 89,
+      "rev": 31
+    },
+    "tblwPNh1E4gd3NtI": {
+      "name": "Agent Devices",
+      "records_count": 4,
+      "rev": 1920
+    }
+  }
+}

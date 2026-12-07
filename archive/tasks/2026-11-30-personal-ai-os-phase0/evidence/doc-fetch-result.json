@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "document": {
+      "content": "<title>Personal AI OS - Phase 0 云文档验证</title>\n\n# Phase 0 云文档验证\n\n本文档由 Local Agent 通过飞书 CLI 创建，用于验证 Personal AI OS Phase 0 的云文档创建与更新能力。\n\n- 创建方式：`lark-cli docs +create`\n- 用途：验证长文本内容可存放在飞书云文档中\n- 下一步：追加一段更新内容并重新读取\n\n## 更新验证\n\nLocal Agent 已通过 `lark-cli docs +update` 追加本段内容，说明云文档更新链路可用。该文档后续会作为 Phase 0 长期证据保留。",
+      "document_id": "B2HNdBOnCon0o1xCY62cJhZUnpf",
+      "revision_id": 4
+    }
+  }
+}

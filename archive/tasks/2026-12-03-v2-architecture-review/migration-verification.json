@@ -1,0 +1,14 @@
+{
+  "duplicate_ancestor_pairs": [],
+  "hierarchy_links": 6,
+  "hierarchy_ok": true,
+  "notes_ok": true,
+  "ok": true,
+  "old_parent_note_links": 0,
+  "parent_has_no_redundant_child_notes": true,
+  "parent_workbench_child_count": 6,
+  "parent_workbench_direct_note_count": 0,
+  "parent_workbench_note_count": 6,
+  "workbench_topic_items_after": 26,
+  "workbench_topic_items_before": 32
+}

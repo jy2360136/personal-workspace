@@ -1,0 +1,95 @@
+Personal AI OS Phase 0 final verification
+Timestamp: 2026-12-01T00:05:56.7014778+08:00
+
+[unittest]
+test_http_error_is_sanitized_and_exposed (test_adapter.OpenCodeGoAdapterTests.test_http_error_is_sanitized_and_exposed) ... ok
+test_request_shape_and_text_extraction (test_adapter.OpenCodeGoAdapterTests.test_request_shape_and_text_extraction) ... ok
+test_static_adapter_contract (test_adapter.OpenCodeGoAdapterTests.test_static_adapter_contract) ... ok
+test_dry_run_does_not_write (test_sync.SyncRunnerTests.test_dry_run_does_not_write) ... ok
+test_model_failure_marks_record_failed (test_sync.SyncRunnerTests.test_model_failure_marks_record_failed) ... ok
+test_non_pending_record_is_skipped (test_sync.SyncRunnerTests.test_non_pending_record_is_skipped) ... ok
+test_pending_record_is_processed_and_written_back (test_sync.SyncRunnerTests.test_pending_record_is_processed_and_written_back) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.553s
+
+OK
+unittest_exit=0
+
+[py_compile]
+py_compile_exit=0
+
+[workspace_hygiene]
+Workspace hygiene check passed.
+hygiene_exit=0
+
+[feishu_connect]
+{
+  "ok": true,
+  "connected": true,
+  "message": "Feishu user identity is already ready.",
+  "status": {
+    "ok": true,
+    "appId": "cli_ab87348928f89cb1",
+    "brand": "feishu",
+    "identity": "user",
+    "user": {
+      "status": "ready",
+      "tokenStatus": "valid",
+      "expiresAt": "2026-12-01T00:32:19+08:00",
+      "refreshExpiresAt": "2026-12-07T22:32:19+08:00"
+    },
+    "bot": {
+      "status": "ready"
+    }
+  }
+}
+connect_exit=0
+
+[base_tables]
+{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "tables": [
+      {
+        "id": "tblnRSPC1j01B7Py",
+        "name": "灵感与视频",
+        "records_count": 3,
+        "rev": 5
+      },
+      {
+        "id": "tblCZTA3IQOLnwwL",
+        "name": "Inbox",
+        "records_count": 1,
+        "rev": 2
+      },
+      {
+        "id": "tblnjNGLreGKbWTn",
+        "name": "Agent Jobs",
+        "records_count": 1,
+        "rev": 2
+      },
+      {
+        "id": "tblwPNh1E4gd3NtI",
+        "name": "Agent Devices",
+        "records_count": 1,
+        "rev": 2
+      }
+    ],
+    "total": 4
+  }
+}
+table_list_exit=0
+
+[sync_dry_run]
+{
+  "ok": true,
+  "dry_run": true,
+  "scanned": 3,
+  "candidates": 0,
+  "processed": 0,
+  "failed": 0,
+  "items": []
+}
+dry_run_exit=0

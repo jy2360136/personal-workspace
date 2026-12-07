@@ -1,0 +1,11 @@
+[
+ {"type":"text","name":"标题"},
+ {"type":"select","name":"输入类型","multiple":false,"options":[{"name":"视频链接"},{"name":"文章链接"},{"name":"文件"},{"name":"文本"},{"name":"灵感"},{"name":"其他"}]},
+ {"type":"text","name":"原始输入"},
+ {"type":"text","name":"来源平台"},
+ {"type":"select","name":"状态","multiple":false,"options":[{"name":"待处理"},{"name":"处理中"},{"name":"已归档"},{"name":"失败"}]},
+ {"type":"text","name":"备注"},
+ {"type":"text","name":"处理任务"},
+ {"type":"text","name":"处理结果"},
+ {"type":"created_at","name":"创建时间","style":{"format":"yyyy-MM-dd HH:mm"}}
+]

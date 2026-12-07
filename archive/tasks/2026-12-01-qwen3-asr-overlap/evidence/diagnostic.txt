@@ -1,0 +1,5 @@
+date=2026-12-01T10:47:20.9179557+08:00
+python=Python 3.11.9
+torch=2.11.0+cu128 True NVIDIA GeForce RTX 4060 Ti 4.57.6
+model_bytes=4703115105
+chrome_processes=0

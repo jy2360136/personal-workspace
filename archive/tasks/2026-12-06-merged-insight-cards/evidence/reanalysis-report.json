@@ -1,0 +1,270 @@
+{
+  "started_at": "2026-12-06T17:33:51.598301+08:00",
+  "base_url": "http://127.0.0.1:8008",
+  "device_id": "fa339c81-bd8a-4860-a90d-9672b003105d",
+  "enqueued": [],
+  "jobs": [
+    {
+      "job_id": "job_2c55a9c86e834f86922d",
+      "source_id": "src_40648f649a3c44c59217",
+      "job_type": "parse_video",
+      "started_at": "2026-12-06T17:33:52.802626+08:00",
+      "ok": true,
+      "status": "completed",
+      "note_ids": [
+        "note_a213e54007714a689109",
+        "note_900d0f3088cb4432968b",
+        "note_556f33bff4cc4da8bca8",
+        "note_97d9fe47b32c449b81df"
+      ],
+      "metadata": {
+        "transcript_source": "existing_text",
+        "note_count": 4,
+        "platform": "Bilibili"
+      },
+      "finished_at": "2026-12-06T17:36:08.259713+08:00"
+    }
+  ],
+  "sources_after": [
+    {
+      "id": "src_40648f649a3c44c59217",
+      "title": "女儿上小学了，AI时代，下一代学什么？",
+      "source_type": "video",
+      "user_state": "pending",
+      "processing_status": "pending_review",
+      "counts": {
+        "total": 4,
+        "pending": 4,
+        "accepted": 0,
+        "rejected": 0,
+        "discarded": 0,
+        "classified": 0,
+        "unassigned": 0
+      },
+      "transcript_chars": 3546,
+      "summary_chars": 67
+    },
+    {
+      "id": "src_5184f99ea557406e979d",
+      "title": "最被低估的4种补剂，你错过几个",
+      "source_type": "video",
+      "user_state": "pending",
+      "processing_status": "pending_review",
+      "counts": {
+        "total": 8,
+        "pending": 8,
+        "accepted": 0,
+        "rejected": 0,
+        "discarded": 0,
+        "classified": 0,
+        "unassigned": 0
+      },
+      "transcript_chars": 3143,
+      "summary_chars": 76
+    },
+    {
+      "id": "src_c5934c70183b4e2a8767",
+      "title": "微信明确：禁止外挂！",
+      "source_type": "article",
+      "user_state": "discarded",
+      "processing_status": "pending_review",
+      "counts": {
+        "total": 9,
+        "pending": 9,
+        "accepted": 0,
+        "rejected": 0,
+        "discarded": 0,
+        "classified": 0,
+        "unassigned": 0
+      },
+      "transcript_chars": 299,
+      "summary_chars": 295
+    },
+    {
+      "id": "src_ef3a94333b46409190fc",
+      "title": "与共",
+      "source_type": "article",
+      "user_state": "discarded",
+      "processing_status": "pending_review",
+      "counts": {
+        "total": 11,
+        "pending": 11,
+        "accepted": 0,
+        "rejected": 0,
+        "discarded": 0,
+        "classified": 0,
+        "unassigned": 0
+      },
+      "transcript_chars": 898,
+      "summary_chars": 341
+    },
+    {
+      "id": "src_df08c660e5d648fda4c2",
+      "title": "AI时代，下一代学什么？",
+      "source_type": "video",
+      "user_state": "discarded",
+      "processing_status": "pending_review",
+      "counts": {
+        "total": 6,
+        "pending": 0,
+        "accepted": 5,
+        "rejected": 1,
+        "discarded": 1,
+        "classified": 3,
+        "unassigned": 2
+      },
+      "transcript_chars": 0,
+      "summary_chars": 31
+    },
+    {
+      "id": "src_d7ffc27809bc494c837b",
+      "title": "目前ai发展太过迅速，许多行业都可能涉及到裁员和结构重建，我猜想未来大概率要回归到人与人的接触上",
+      "source_type": "idea",
+      "user_state": "pending",
+      "processing_status": "pending_review",
+      "counts": {
+        "total": 8,
+        "pending": 7,
+        "accepted": 1,
+        "rejected": 0,
+        "discarded": 0,
+        "classified": 1,
+        "unassigned": 0
+      },
+      "transcript_chars": 95,
+      "summary_chars": 238
+    },
+    {
+      "id": "src_b989fe885fa54100b783",
+      "title": "【万粉回馈】用Chat让Codex减少防御性！！在Codex里用上Claude!!!~~还有dot小妙招~分享给大家。",
+      "source_type": "video",
+      "user_state": "pending",
+      "processing_status": "pending_review",
+      "counts": {
+        "total": 22,
+        "pending": 22,
+        "accepted": 0,
+        "rejected": 0,
+        "discarded": 0,
+        "classified": 0,
+        "unassigned": 0
+      },
+      "transcript_chars": 4781,
+      "summary_chars": 111
+    },
+    {
+      "id": "src_256a32d3f87b4286bb79",
+      "title": "采购吃回扣的100种方法",
+      "source_type": "video",
+      "user_state": "pending",
+      "processing_status": "pending_review",
+      "counts": {
+        "total": 11,
+        "pending": 11,
+        "accepted": 0,
+        "rejected": 0,
+        "discarded": 0,
+        "classified": 0,
+        "unassigned": 0
+      },
+      "transcript_chars": 2569,
+      "summary_chars": 50
+    },
+    {
+      "id": "src_41845689a0f5401cab29",
+      "title": "Prompt和Skill之后，我们可能都得学一点「AI管理学」。",
+      "source_type": "article",
+      "user_state": "pending",
+      "processing_status": "pending_review",
+      "counts": {
+        "total": 13,
+        "pending": 13,
+        "accepted": 0,
+        "rejected": 0,
+        "discarded": 0,
+        "classified": 0,
+        "unassigned": 0
+      },
+      "transcript_chars": 7723,
+      "summary_chars": 277
+    },
+    {
+      "id": "src_8fa0de835fc044f6bb40",
+      "title": "主流二游厂商实力对比分析",
+      "source_type": "video",
+      "user_state": "pending",
+      "processing_status": "pending_review",
+      "counts": {
+        "total": 5,
+        "pending": 5,
+        "accepted": 0,
+        "rejected": 0,
+        "discarded": 0,
+        "classified": 0,
+        "unassigned": 0
+      },
+      "transcript_chars": 3658,
+      "summary_chars": 120
+    },
+    {
+      "id": "src_c9c38dd15d99446f8cf7",
+      "title": "【小白必看】一口气搞懂：AI到底怎么帮你做自媒体！",
+      "source_type": "video",
+      "user_state": "pending",
+      "processing_status": "pending_review",
+      "counts": {
+        "total": 19,
+        "pending": 19,
+        "accepted": 0,
+        "rejected": 0,
+        "discarded": 0,
+        "classified": 0,
+        "unassigned": 0
+      },
+      "transcript_chars": 1596,
+      "summary_chars": 55
+    },
+    {
+      "id": "src_49550596fe134fb68bb5",
+      "title": "为什么领导从不生病？撕开职场请假规则的隐形特权",
+      "source_type": "video",
+      "user_state": "pending",
+      "processing_status": "pending_review",
+      "counts": {
+        "total": 7,
+        "pending": 7,
+        "accepted": 0,
+        "rejected": 0,
+        "discarded": 0,
+        "classified": 0,
+        "unassigned": 0
+      },
+      "transcript_chars": 5489,
+      "summary_chars": 100
+    },
+    {
+      "id": "src_a2fff4d232bc47e89c0c",
+      "title": "不会托关系的老实人，是如何解决问题的",
+      "source_type": "video",
+      "user_state": "pending",
+      "processing_status": "pending_review",
+      "counts": {
+        "total": 9,
+        "pending": 9,
+        "accepted": 0,
+        "rejected": 0,
+        "discarded": 0,
+        "classified": 0,
+        "unassigned": 0
+      },
+      "transcript_chars": 3483,
+      "summary_chars": 83
+    }
+  ],
+  "learning_guidance": {
+    "feedback_count": 0,
+    "profile_version": null,
+    "guidance_chars": 0
+  },
+  "finished_at": "2026-12-06T17:36:08.270771+08:00"
+}

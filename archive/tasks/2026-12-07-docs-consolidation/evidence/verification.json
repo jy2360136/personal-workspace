@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-07",
+  "task": "docs-consolidation",
+  "current_docs": [
+    "project-status.md",
+    "system-overview.md",
+    "operations.md",
+    "known-limitations.md"
+  ],
+  "work_docs": [
+    "HANDOFF.md",
+    "ROADMAP.md"
+  ],
+  "archived_current_docs": "archive/references/current-docs-before-consolidation-2026-12-07",
+  "archived_work": "archive/references/work-before-consolidation-2026-12-07",
+  "active_docs_with_broken_links": 0,
+  "services": {
+    "backend": "ok",
+    "database": "ok",
+    "frontend": 200
+  }
+}

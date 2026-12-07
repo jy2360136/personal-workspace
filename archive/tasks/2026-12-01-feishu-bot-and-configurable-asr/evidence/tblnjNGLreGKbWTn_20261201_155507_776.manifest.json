@@ -1,0 +1,287 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "ZyxhbEhssarM15soWPXcUyAFnBh",
+  "table_id": "tblnjNGLreGKbWTn",
+  "rev": 54,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 200,
+  "records_count": 8,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "D:\\personal-workspace\\tblnjNGLreGKbWTn_20261201_155507_776.ndjson",
+  "record_file_size_bytes": 10806,
+  "manifest_file": "D:\\personal-workspace\\tblnjNGLreGKbWTn_20261201_155507_776.manifest.json",
+  "columns": {
+    "Checkpoint": {
+      "field_id": "fldonagfxY",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 2,
+        "max_length": 599
+      },
+      "example": "{\"stage\": \"simulation_completed\", \"status\": \"completed\", \"progress\": 100, \"updated_at\": \"2026-12-01 00:53:34\", \"artifact_type\": ",
+      "example_truncated": true
+    },
+    "Claim Count": {
+      "field_id": "fldnRRY8vY",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 2,
+        "avg": 1
+      },
+      "example": 0
+    },
+    "Claim Token": {
+      "field_id": "fldTpKYBcK",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 2,
+        "max_length": 32
+      },
+      "example": "a1ef59673fc94fe9a3ce1d17cc739930"
+    },
+    "Claimed By Device ID": {
+      "field_id": "fldbW7N1Dd",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 2,
+        "max_length": 36
+      },
+      "example": "fa339c81-bd8a-4860-a90d-9672b003105d"
+    },
+    "Completed At": {
+      "field_id": "fldWfeL47q",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 2,
+        "min": "2026-12-01T00:53:35.000+08:00",
+        "max": "2026-12-01T01:19:39.000+08:00"
+      },
+      "example": "2026-12-01T00:53:35.000+08:00"
+    },
+    "Created At": {
+      "field_id": "fld1lGh697",
+      "field_type": "created_at",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "min": "2026-11-30T23:38:28.000+08:00",
+        "max": "2026-12-01T15:54:48.000+08:00"
+      },
+      "example": "2026-11-30T23:38:28.000+08:00"
+    },
+    "Current Stage": {
+      "field_id": "fldufbTTdn",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 12
+      },
+      "example": "queued"
+    },
+    "Error Message": {
+      "field_id": "fldyCPCzlT",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 8,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "Inbox": {
+      "field_id": "fldpEB4L4N",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 7,
+        "max_length": 16
+      },
+      "example": "reczz28gD3SbKOuM"
+    },
+    "Job ID": {
+      "field_id": "fldPhOa5EC",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 31
+      },
+      "example": "phase0-job-001"
+    },
+    "Job Type": {
+      "field_id": "fldteH5l5Q",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "其他"
+      ]
+    },
+    "Last Heartbeat At": {
+      "field_id": "fldno03Tnn",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 2,
+        "min": "2026-12-01T00:53:11.000+08:00",
+        "max": "2026-12-01T01:19:25.000+08:00"
+      },
+      "example": "2026-12-01T00:53:11.000+08:00"
+    },
+    "Lease Expires At": {
+      "field_id": "fldUPS8W9s",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 8
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "Max Retry": {
+      "field_id": "fldtF2BWj2",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 3,
+        "max": 3,
+        "avg": 3
+      },
+      "example": 3
+    },
+    "Priority": {
+      "field_id": "fldeEGoz5u",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 2
+      },
+      "example": "P1"
+    },
+    "Progress": {
+      "field_id": "fldRJ4hJw0",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 100,
+        "avg": 87.5
+      },
+      "example": 0
+    },
+    "Result Document": {
+      "field_id": "fldRvTohFh",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 2,
+        "max_length": 110
+      },
+      "example": "[simulation://sim-phase1-001](http://simulation://sim-phase1-001)"
+    },
+    "Retry Count": {
+      "field_id": "fld2ATHo8i",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 0,
+        "avg": 0
+      },
+      "example": 0
+    },
+    "Source": {
+      "field_id": "fld2L7X9Jj",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 8,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "Started At": {
+      "field_id": "fld9mMEb7x",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 2,
+        "min": "2026-12-01T00:53:11.000+08:00",
+        "max": "2026-12-01T01:18:08.000+08:00"
+      },
+      "example": "2026-12-01T00:53:11.000+08:00"
+    },
+    "Status": {
+      "field_id": "fldj6w62YW",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "pending"
+      ]
+    },
+    "Updated At": {
+      "field_id": "fldEMLhjWX",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 1,
+        "min": "2026-12-01T00:53:35.000+08:00",
+        "max": "2026-12-01T15:54:47.000+08:00"
+      },
+      "example": "2026-12-01T00:53:35.000+08:00"
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28fwQAGqK68"
+    },
+    "标题": {
+      "field_id": "fldQstQie1",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 40
+      },
+      "example": "Phase 0 模拟任务"
+    },
+    "输入内容": {
+      "field_id": "fldHqIqGDl",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 133
+      },
+      "example": "验证 Agent Jobs 最小读写"
+    }
+  }
+}

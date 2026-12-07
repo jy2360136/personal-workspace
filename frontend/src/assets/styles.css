@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  color: #22231f;
+  background: #f7f7f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+html, body, #app { width: 100%; max-width: 100%; overflow-x: clip; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: #f7f7f5; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+
+.panel {
+  background: white;
+  border: 1px solid #e5e5df;
+  border-radius: 10px;
+}
+
+.field {
+  width: 100%;
+  border: 1px solid #deded7;
+  border-radius: 8px;
+  background: white;
+  padding: 9px 11px;
+  outline: none;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.field:focus { border-color: #74776b; box-shadow: 0 0 0 3px rgba(90, 94, 82, .08); }
+.field-icon { padding-left: 2.5rem; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  padding: 7px 11px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background .12s ease, border-color .12s ease, opacity .12s ease;
+}
+.btn-primary { background: #292a25; color: white; }
+.btn-primary:hover { background: #3a3b34; }
+.btn-secondary { background: white; border-color: #dadad3; color: #34352f; }
+.btn-secondary:hover { background: #f3f3ef; }
+.btn-danger { background: white; border-color: #e7c7c5; color: #a43a35; }
+.btn-danger:hover { background: #fff6f5; }
+.btn-ghost { background: transparent; color: #62645c; }
+.btn-ghost:hover { background: #efefe9; }
+
+.scrollbar-thin { scrollbar-width: thin; scrollbar-color: #d3d3cc transparent; }
+.scrollbar-thin::-webkit-scrollbar { width: 7px; height: 7px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #d3d3cc; border-radius: 8px; }
+
+.fade-enter-active, .fade-leave-active { transition: opacity .15s ease; }
+.fade-enter-from, .fade-leave-to { opacity: 0; }

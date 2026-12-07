@@ -1,0 +1,26 @@
+[Unit]
+Description=Personal AI OS Feishu Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=personalaios
+Group=personalaios
+WorkingDirectory=/opt/personal-ai-os-bot
+Environment=HOME=/home/personalaios
+Environment=PYTHONUTF8=1
+Environment=PYTHONUNBUFFERED=1
+EnvironmentFile=/etc/personal-ai-os-bot/bot.env
+ExecStart=/opt/personal-ai-os-bot/.venv/bin/personal-ai-os bot run --config /etc/personal-ai-os-bot/config.local.json
+Restart=always
+RestartSec=5
+KillMode=control-group
+TimeoutStopSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/opt/personal-ai-os-bot/logs /opt/personal-ai-os-bot/config /opt/personal-ai-os-bot/tmp /home/personalaios/.lark-cli
+
+[Install]
+WantedBy=multi-user.target

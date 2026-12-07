@@ -1,0 +1,15 @@
+[
+ {"type":"text","name":"Source ID"},
+ {"type":"text","name":"标题"},
+ {"type":"select","name":"来源类型","multiple":false,"options":[{"name":"视频"},{"name":"文章"},{"name":"网页"},{"name":"文件"},{"name":"其他"}]},
+ {"type":"text","name":"原始链接","style":{"type":"url"}},
+ {"type":"text","name":"平台"},
+ {"type":"text","name":"作者"},
+ {"type":"text","name":"时长"},
+ {"type":"select","name":"内容状态","multiple":false,"options":[{"name":"已收集"},{"name":"处理中"},{"name":"已完成"},{"name":"失败"}]},
+ {"type":"text","name":"字幕文档","style":{"type":"url"}},
+ {"type":"text","name":"分析文档","style":{"type":"url"}},
+ {"type":"text","name":"摘要"},
+ {"type":"text","name":"Job ID"},
+ {"type":"created_at","name":"收集日期","style":{"format":"yyyy-MM-dd HH:mm"}}
+]

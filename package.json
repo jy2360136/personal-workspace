@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "test": "python -m unittest discover -s tests -v",
+    "verify": "python scripts/verify_phase0.py --from-codex-config --check-lark"
+  },
+  "dependencies": {
+    "@larksuite/cli": "^1.0.100"
+  }
+}
