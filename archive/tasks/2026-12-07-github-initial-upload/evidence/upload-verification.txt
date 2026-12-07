@@ -1,0 +1,10 @@
+status=success
+repository=https://github.com/jy2360136/personal-workspace
+branch=main
+initial_commit=58673eb01bab2e4639d822cd228ad9b097c6115e
+remote_main_after_first_push=58673eb01bab2e4639d822cd228ad9b097c6115e
+initial_remote_files=342
+initial_committed_size_mb=5.26
+verification=GitHub Contents API showed repository content and README; remote tree contained no .env, database, backup, node_modules, .venv, dist, tsbuildinfo or launcher executable.
+auth=Git Credential Manager browser/device authorization
+note=One later git fetch/ls-remote attempt encountered a transient connection reset after the successful push; GitHub API and the successful push both confirmed the remote state.

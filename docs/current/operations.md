@@ -27,6 +27,14 @@ npm run dev -- --host 127.0.0.1
 
 开发账号和密码由 `.env` 的 `PERSONAL_AI_OS_ADMIN_USERNAME` / `PERSONAL_AI_OS_ADMIN_PASSWORD` 决定，不要把开发密码用于生产。
 
+## 源代码仓库
+
+- GitHub：https://github.com/jy2360136/personal-workspace
+- 默认分支：`main`；本地 `origin` 已连接远程仓库。
+- 当前仓库为公开仓库，只提交源码、迁移、测试、脚本、文档、示例配置和长期证据。
+- `.env`、本机配置、SQLite 数据库、数据库备份、日志、临时文件、依赖目录和构建产物不得提交。
+- 推送认证使用 Git Credential Manager 的浏览器授权，不在远程 URL 或仓库文件中保存凭据。
+
 ## 当前关键 API
 
 | 方法 | 路径 | 说明 |
